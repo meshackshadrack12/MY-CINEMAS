@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSearch - Find Your Favorite Movies</title>
+    <meta name="description" content="Search and discover movies using our dynamic movie database app.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <span class="logo-red">Cine</span><span class="logo-blue">Search</span>
+        </div>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search for movies, series...">
+            <button id="search-btn">Search</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="welcome-message" class="state-message">
+            <h2>Discover Great Movies</h2>
+            <p>Enter a keyword above to start searching.</p>
+        </div>
+        
+        <div id="loading-spinner" class="spinner hidden"></div>
+
+        <div id="movie-gallery" class="gallery hidden">
+            <!-- Movie cards will be injected here -->
+        </div>
+
+        <div id="error-message" class="state-message hidden">
+            <h2>No movies found</h2>
+            <p id="error-text">Try adjusting your search terms.</p>
+        </div>
+    </main>
+
+    <!-- Modal for Details View -->
+    <div id="movie-modal" class="modal hidden">
+        <div class="modal-content">
+            <button id="close-modal" class="close-btn">&times;</button>
+            <div id="modal-body" class="modal-body">
+                <!-- Details injected here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
